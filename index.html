@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Check any file for passwords, card numbers, contact details and hidden information before you share it. Nothing is uploaded." />
+    <title>Safe to share?</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256' shape-rendering='crispEdges'%3E%3Cpath fill='%23c94b3b' fill-rule='evenodd' d='M0 0H256V256H0Z'/%3E%3Cpath fill='%231b1a2b' fill-rule='evenodd' d='M64 0H192V16H64ZM64 16V48H48V16ZM192 16H208V48H192ZM240 112V96H16V112ZM208 128H48V208H32V128H0V80H32V48H48V80H208V48H224V80H256V128H224V208H208ZM192 208H208V224H224V240H192ZM80 176V144H112V176ZM48 208H64V240H32V224H48ZM176 144V176H144V144ZM32 240V256H16V240ZM224 240H240V256H224Z'/%3E%3Cpath fill='%237a4a2b' fill-rule='evenodd' d='M48 64V48H64V16H192V48H208V64ZM240 96V112H16V96Z'/%3E%3Cpath fill='%23f2c49b' fill-rule='evenodd' d='M80 144V176H112V144ZM208 208H192V224H64V208H48V128H208ZM144 144V176H176V144Z'/%3E%3Cpath fill='%23e8d9b0' fill-rule='evenodd' d='M32 256V240H64V224H192V240H224V256Z'/%3E%3Cpath fill='%23ffc91f' fill-rule='evenodd' d='M208 64V80H48V64Z'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header>
+      <div class="portrait" aria-hidden="true">
+        <canvas id="detective" width="16" height="12"></canvas>
+        <canvas id="glass" width="16" height="12"></canvas>
+      </div>
+      <h1>Safe to share?</h1>
+      <div class="choose">
+        <button type="button" class="main" id="choose-files">Choose files</button>
+        <button type="button" id="choose-folder">Choose a folder</button>
+      </div>
+      <input type="file" id="file" multiple hidden />
+      <input type="file" id="folder" webkitdirectory hidden />
+    </header>
+
+    <aside>
+      <div class="lists">
+        <p id="intro">Finds passwords, keys, card numbers, contact details and hidden information in almost any file.</p>
+        <h2 id="summary" tabindex="-1"></h2>
+        <p id="note"></p>
+        <section id="shared" hidden>
+          <h3>In several files</h3>
+          <ul id="shared-list"></ul>
+        </section>
+        <section id="own" hidden>
+          <h3>Files</h3>
+          <ul id="file-list"></ul>
+        </section>
+      </div>
+      <div class="words">
+        <label for="words">Also look for your own words</label>
+        <textarea id="words" rows="1" spellcheck="false" autocomplete="off" aria-describedby="words-hint"></textarea>
+        <span id="words-hint">Names, clients or projects, one per line. Not saved.</span>
+      </div>
+    </aside>
+
+    <main id="board">
+      <button type="button" id="start"><strong>Drop files here</strong><span>or click to choose them</span><small>Your browser may call choosing a folder an upload, but nothing is sent anywhere.</small></button>
+      <div class="slip"><p id="progress" role="status"></p><button type="button" id="stop" hidden>Stop</button></div>
+      <p id="error" role="alert"></p>
+      <section id="results" aria-labelledby="board-title" hidden>
+        <h2 id="board-title" tabindex="-1"></h2>
+        <p id="board-note"></p>
+        <div class="pinned">
+          <svg id="string" aria-hidden="true"><polyline points="" /></svg>
+          <ul id="findings"></ul>
+        </div>
+      </section>
+      <p class="promise">Nothing leaves your computer.</p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
