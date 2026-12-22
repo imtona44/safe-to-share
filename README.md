@@ -5,17 +5,23 @@
 
 # Safe to share?
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/imtona44/safe-to-share)](https://github.com/imtona44/safe-to-share/releases/latest)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/imtona)
+
 Drop in any file and see what it would leak before you share it. It only reports what it finds. It never changes your files.
 
-[![The pixel detective with his magnifying glass. Opens the video.](promo/cover.png)](promo/safe-to-share-promo.mp4)
+[![A silent preview of the video: the pixel detective finds private info in files.](promo/preview.webp)](https://cdn.jsdelivr.net/gh/imtona44/safe-to-share@v1.0.0/promo/safe-to-share-promo.mp4)
 
-[Watch the 36-second video](promo/safe-to-share-promo.mp4)
+[Watch the 36-second video with sound](https://cdn.jsdelivr.net/gh/imtona44/safe-to-share@v1.0.0/promo/safe-to-share-promo.mp4)
 
 The page looks like a detective's corkboard from a retro game. The files are on the left, and what was found in the chosen one is pinned to the board on the right.
 
 Choose a folder to check a whole project. Results are grouped by file, with anything that's the same in several files shown once at the top, and choosing a file shows each item in place.
 
-It's a local tool. `npm run build` makes one file, `dist/safe-to-share.html`. Double-click it to open it in your browser: no server, install or internet needed. You can move or copy that file anywhere.
+## Get it
+
+Download **safe-to-share.html** from the [latest release](https://github.com/imtona44/safe-to-share/releases/latest) and double-click it to open it in your browser. It's one file, with no server, install or internet needed, and you can move or copy it anywhere.
 
 Its Content Security Policy only allows the script inside the file, and blocks that script from making network requests.
 
@@ -28,6 +34,8 @@ npm install
 npm test
 npm run build
 ```
+
+This makes `dist/safe-to-share.html`.
 
 ## What it finds
 
@@ -70,4 +78,14 @@ npm run build
 
 ## Credits
 
-PDFs are read with [PDF.js](https://mozilla.github.io/pdf.js/) by Mozilla (Apache 2.0), which is built into the file along with its image decoders. Words in pictures are read with [tesseract-wasm](https://github.com/robertknight/tesseract-wasm) (BSD 2-Clause), a build of [Tesseract](https://github.com/tesseract-ocr/tesseract) (Apache 2.0), and its English data. The page uses the fonts [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) and [VT323](https://fonts.google.com/specimen/VT323) (both SIL Open Font License). The pixel art is original. The music in the video is [Covert Action](https://opengameart.org/content/covert-action) by Congus Bongus (CC0).
+PDFs are read with [PDF.js](https://mozilla.github.io/pdf.js/) by Mozilla (Apache 2.0), which is built into the file along with its image decoders. Words in pictures are read with [tesseract-wasm](https://github.com/robertknight/tesseract-wasm) (BSD 2-Clause), a build of [Tesseract](https://github.com/tesseract-ocr/tesseract) (Apache 2.0), and its English data. The page uses the fonts [Press Start 2P](https://fonts.google.com/specimen/Press+Start+2P) and [VT323](https://fonts.google.com/specimen/VT323) (both SIL Open Font License). The pixel art is original. The music in the video is [Covert Action](https://opengameart.org/content/covert-action) by Congus Bongus (CC0). The full license texts are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+
+## Support
+
+Safe to share? is free. If it caught something before you sent it, you can buy me a coffee.
+
+<a href="https://www.buymeacoffee.com/imtona"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50"></a>
+
+## License
+
+MIT. See [LICENSE](LICENSE).

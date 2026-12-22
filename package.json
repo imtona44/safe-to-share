@@ -1,7 +1,19 @@
 {
-  "name": "safe-to-share",
-  "private": true,
-  "version": "0.1.0",
+  "name": "@imtona44/safe-to-share",
+  "version": "1.0.0",
+  "description": "Checks your files for private info before you share them. Works offline, nothing leaves your computer.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imtona44/safe-to-share.git"
+  },
+  "files": [
+    "dist/safe-to-share.html",
+    "THIRD-PARTY-LICENSES.txt"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "type": "module",
   "engines": {
     "node": ">=22.18"
@@ -14,12 +26,10 @@
   "devDependencies": {
     "@fontsource/press-start-2p": "^5.3.1",
     "@fontsource/vt323": "^5.3.1",
-    "typescript": "^7.1.2",
-    "vite": "^8.4.5"
-  },
-  "dependencies": {
     "@tesseract.js-data/eng": "^1.0.0",
     "pdfjs-dist": "^6.5.438",
-    "tesseract-wasm": "^0.11.0"
+    "tesseract-wasm": "^0.11.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }
